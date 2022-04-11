@@ -1,10 +1,13 @@
 # Examples of bot's status message
 
+**Available config for displaying status**
+```json
 "steam_connect_button" : true,
-"minimal" : true,
+"minimal" : false,
 "server_enable_playerlist" : true,
 "server_enable_graph" : true,
-"server_enable_numbers" : true
+"server_enable_numbers" : false
+```
 
 ### Minimal
 ```json
