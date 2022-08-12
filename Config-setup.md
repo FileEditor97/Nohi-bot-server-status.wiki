@@ -3,7 +3,6 @@
 ```json
 {
 	"statusUpdateTime" : 120,
-	"ownerID" : "684002980665089486",
 
 	"instances": [
 		{
@@ -39,10 +38,6 @@
 ### "statusUpdateTime" _(seconds)_
 How often will bot by itself update status message. Recommended 120/180, values below 30 may result in being limited by Discord API.  
 Как часто бот будет обновлять информацию о сервере. Рекомендуется выставить значение 120/180, значения ниже 30 могут привести к блокировке со стороны Discord API.
-
-### "ownerID" _(user ID)_
-Bot's owner's ID for accessing special commands. Has little effect on bot's functioning.  
-ID владельца бота для доступа к специальным коммандам. Не обязателен.
 
 ## Instances / Серверные
 
