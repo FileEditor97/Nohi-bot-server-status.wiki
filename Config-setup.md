@@ -22,10 +22,11 @@
 			"server_logo" : "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Font_Awesome_5_solid_chess-board.svg/1024px-Font_Awesome_5_solid_chess-board.svg.png",
 			"server_url" : "http://example.com/",
 			"server_color" : "#00FF00",
+			"server_gamemode": "DarkRP",
 			 
 			"steam_connect_button" : false,
 			"minimal" : false,
-			"server_enable_playerlist" : true,
+			"server_playerlist" : "1",
 			"server_enable_graph" : true,
 			"server_enable_numbers" : false
 		}
@@ -90,6 +91,10 @@ Link to server website or other. Connected to "server_title" above.
 ### "server_color" _(hex color)_
 Color of message and graph. Example where to choose [Hex Color picker](https://colors-picker.com/hex-color-picker/)  
 Цвет сообщения и графика. Пример где взять [Hex Color picker](https://colors-picker.com/hex-color-picker/)
+
+### "server_gamemode" _(string)_
+Server's game mode, category in which server is located. For gmod ex. DarkRP, MilitaryRP...  
+Игровой режим сервера, категория в которой сервер находиться. Пример для gmod - DarkRP или MilitaryRP.
 
 ### "steam_connect_button"/"minimal"/"server_enable_playerlist"/"server_enable_graph"/"server_enable_numbers" _(true/false)_
 Described in [Examples page](https://github.com/FileEditor97/Nohi-bot-server-status/wiki/Examples)  
